@@ -1,4 +1,4 @@
 ### Thrift is similar to Google Protobuf,which will generate the code using some schema file(Such as IDL).
 Thrift helps users to generate the skeleton code of server side or client side,and it is very easy to use the generate code to create the input and output objects and invoke the corresponding method without reflection.As we know, the reflect is of poor performance.We can cache the reflection method, but it is a little ugly and consumes some necessary memory.After reading the code of thrift,the generated code is elegant.   
 
-We usually use WSDL to define a Web services(SOAP service).The defined file describes the interface, which maybe contains multiple method, and each method has input types and output types. We are used to write code first and does not accustomed to write service interface definition files.
+We usually use WSDL to define a Web services(SOAP service).The defined file describes the interface, which maybe contain multiple method, and each method has input types and output types. We are used to write code first and does not accustomed to write service interface definition files.
