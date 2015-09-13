@@ -1,4 +1,4 @@
-# * First step
+* # * First step
 #   define thrift IDL files.
   1. mutiply.thrift
  
