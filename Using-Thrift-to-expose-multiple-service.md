@@ -1,37 +1,37 @@
-* First step
-  define thrift IDL files.
+# * First step
+#   define thrift IDL files.
   1. mutiply.thrift
  
- namespace java com.bestree.thrift.demo.multiplyservice
+ `namespace java com.bestree.thrift.demo.multiplyservice`
 
-typedef i32 int
+`typedef i32 int`
 
-struct Result
-{
-   1:int result;
-}
+`struct Result`
+`{`
+   `1:int result;`
+`}`
 
-service MultiplyService
-{
-   Result multiply(1:int a,2:int b),
-}
+`service MultiplyService`
+`{`
+   `Result multiply(1:int a,2:int b),`
+`}`
 2. userService.thrift
-namespace java com.bestree.thrift.demo.userservice
+`namespace java com.bestree.thrift.demo.userservice`
 
-typedef i32 int
+`typedef i32 int`
 
-struct User
-{
-   1:int id;
-   2:string name;
-   3:int age;
-}
+`struct User`
+`{`
+   `1:int id;`
+   `2:string name;`
+   `3:int age;`
+`}`
 
-service UserService
-{
-   User add(1:int id),
-}
-* Use thrift.exe to generate the code
+`service UserService`
+`{`
+   `User add(1:int id),`
+`}`
+# * Use thrift.exe to generate the code
 
 thrift --gen <language> <Thrift filename>
 
