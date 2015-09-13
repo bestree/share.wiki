@@ -40,7 +40,7 @@ thrift-0.9.2.exe --gen java D:\opensource\thrift_source\thrift\lib\java\userServ
 thrift-0.9.2.exe --gen java D:\opensource\thrift_source\thrift\lib\java\mutiply.thrift
 
 *The server is:
-    package com.bestree.thrift.demo.server;
+   ' package com.bestree.thrift.demo.server;
 
 import com.bestree.thrift.demo.multiplyservice.MultiplyService;
 import com.bestree.thrift.demo.multiplyservice.MultiplyServiceImpl;
@@ -76,7 +76,7 @@ public class MultiplexedServer
         }
 
     }
-}
+}'
 
 
 
